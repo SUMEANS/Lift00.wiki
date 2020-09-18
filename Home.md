@@ -9,3 +9,9 @@
 
 # GIT
 * [깃기본명령어](https://wordbe.tistory.com/entry/Git-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95-%EC%A0%95%EB%A6%ACcommit-push-pull-request-merge-%EB%93%B1)
+
+# UBUNTU 18.04 APM 설치과정
+* [APM설치법](https://webnautes.tistory.com/1185)  // (/var/www/html)폴더로 php파일 넣어서 실행
+                                                  //  info.php 안뜰때(php.ini 의 short_open_tag = Off를 On 으로 수정)
+## selenium
+[Selenium & Webdriver 설치](https://wordbe.tistory.com/entry/%ED%81%AC%EB%A1%A4%EB%A7%81-Python-Selenium-%EC%82%AC%EC%9A%A9%EB%B2%95)
