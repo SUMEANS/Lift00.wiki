@@ -27,6 +27,10 @@ Search for ESP32:
 
 Update this to the 1.0.4 version. Face detection is broken in versions 1.0.2 and 1.0.3.
 
+> 차이점은 ,,,, 
+
+
+
 ### Connections
 
 The ESP32-CAM doesn’t come with a USB connector so you need either a CP2102 or a FT232RL USB to TTL Serial Converter to connect it to your PC. When using WiFi the ESP32 can use more current than is supplied via USB through these devices resulting in the module crashing and rebooting. I found the top device worked fine (I bought it [here](https://www.ebay.es/itm/CP2102-CONVERTIDOR-USB-2-0-A-RS232-UART-TTL-SERIAL-PARA-ARDUINO-PRO-MINI-C0001/201612882725)) but the FT232RL didn’t work for me. If you use a FT232 with 5v and 3.3v, set the voltage jumper to 3.3v. You might be able to use the 5V from the side of the board to power the 5v pin on the camera.
